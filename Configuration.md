@@ -1,4 +1,6 @@
-### Configuration Options
+Configuration Options
+---------------------
+
 __OSRS_HOST__
 > * LIVE: rr-n1-tor.opensrs.net
 > * TEST: horizon.opensrs.net  
@@ -38,7 +40,9 @@ __MAIL_PASSWORD__
 __MAIL_ENV__
 > Mail environment - LIVE or TEST
 
-### Generating Private Key
+Generating Private Key
+----------------------
+
 To generate a key, login into the RWI by going to the following address:
 
     LIVE:  https://rr-n1-tor.opensrs.net/resellers/
