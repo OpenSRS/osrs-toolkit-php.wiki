@@ -37,3 +37,25 @@ __MAIL_PASSWORD__
 
 __MAIL_ENV__
 > Mail environment - LIVE or TEST
+
+### Generating Private Key
+To generate a key, login into the RWI by going to the following address:
+
+    LIVE:  https://rr-n1-tor.opensrs.net/resellers/
+    TEST:  https://horizon.opensrs.net/resellers/
+
+NOTE:  The TEST system is rather different than the LIVE system.  Therefore,
+during testing, the results that you receive are VERY different than you would
+get on the LIVE system.  Both Personal Names and Domain searching will yield
+different results.  
+
+Once authenticated, scroll down to the bottom of the page where the heading
+shows "Profile Management".  Here, there is a link called "Generate New
+Private Key".  If you are sure you wish to continue, click on the 'OK' button
+on the warning window.  This window ensure that you wish to generate a new
+key.  On refresh, you will see a key similar to this structure:
+
+a2e308f4df69c969de9ada09c39bb43d0e4d0a88ce83fd2c0a193328d16e8bf5080ee7e0ef388fd8aa0dfb42d33dcd02d3de321c9af1f06b
+
+This is essentially the authentication key that you'll be using to working
+with the API.  It's essential to keep this key to yourself!
