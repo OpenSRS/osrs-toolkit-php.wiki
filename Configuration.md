@@ -59,3 +59,18 @@ a2e308f4df69c969de9ada09c39bb43d0e4d0a88ce83fd2c0a193328d16e8bf5080ee7e0ef388fd8
 
 This is essentially the authentication key that you'll be using to working
 with the API.  It's essential to keep this key to yourself!
+
+Whitelisting IP address
+-----------------------
+
+Once you've generated your key (as above), you'll also need to whitelist your
+IP address.  If this is not done, an error will be received and continuing
+with the API will not possible.  To whitelist your IP address, login to either
+LIVE or TEST environment in the RWI (like in section 2.1.0).  Scroll down to
+the bottom of the screen under the "Profile Management" section, there is a
+link called "Add IPs for Script/API Access".  Once you've clicked on that, you
+can "Add New Rule" by typing in the subnet for where your application will be
+hosted.  A total of 5 addresses can be added by default. 
+
+IMPORTANT NOTE:  Adding a new IP address can take up to 15 minutes to
+propagate into our system.   
