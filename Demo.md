@@ -8,7 +8,7 @@ Please follow the directions for your OS to install both Vagrant & Ansible.
 * Vagrant [www.vagrantup.com](https://www.vagrantup.com)
 * Ansible [www.ansible.com](http://www.ansible.com)
 
-Check out osrs-toolkit-php repository
+Check out the osrs-toolkit-php repository
 ```
 git clone https://github.com/OpenSRS/osrs-toolkit-php
 ```
