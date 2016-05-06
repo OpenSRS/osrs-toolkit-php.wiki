@@ -23,7 +23,10 @@ Make a copy of the template config
 cp opensrs/openSRS_config.php.template opensrs/openSRS_config.php
 ```
 
-Edit the config with your favourite editor and add your own reseller settings
+Edit the config with your favourite editor and save your own reseller settings
+```bash
+vim opensrs/openSRS_config.php
+```
 
 Start the vagrant box
 ```bash
